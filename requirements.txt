@@ -1,0 +1,33 @@
+# Core dependencies
+python-dotenv
+pandas
+numpy
+sqlalchemy
+requests
+
+# SAP HANA dependencies
+hdbcli
+sqlalchemy-hana
+
+# Streamlit app dependencies
+streamlit
+plotly
+
+# GenAI Hub dependencies
+sap-ai-sdk-gen[all]
+langchain
+
+# Data analysis and visualization
+matplotlib
+seaborn
+openpyxl
+xlrd
+
+# Optional: Web framework dependencies
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+Werkzeug
+gunicorn
+python-pptx
